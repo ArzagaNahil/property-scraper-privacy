@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Política de Privacidad — Property Scraper</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            line-height: 1.6;
+            color: #e0e0e0;
+            background: #0d1117;
+            padding: 40px 20px;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        h1 {
+            font-size: 2rem;
+            color: #ffffff;
+            margin-bottom: 8px;
+        }
+        .subtitle {
+            color: #8b949e;
+            margin-bottom: 40px;
+            font-size: 0.95rem;
+        }
+        h2 {
+            font-size: 1.3rem;
+            color: #ffffff;
+            margin-top: 32px;
+            margin-bottom: 12px;
+            padding-bottom: 8px;
+            border-bottom: 1px solid #21262d;
+        }
+        p, li {
+            color: #c9d1d9;
+            margin-bottom: 12px;
+        }
+        ul {
+            padding-left: 24px;
+            margin-bottom: 16px;
+        }
+        li {
+            margin-bottom: 8px;
+        }
+        strong {
+            color: #ffffff;
+        }
+        .highlight {
+            background: #161b22;
+            border-left: 4px solid #0969da;
+            padding: 16px 20px;
+            border-radius: 0 8px 8px 0;
+            margin: 16px 0;
+        }
+        .badge {
+            display: inline-block;
+            background: #0969da;
+            color: #ffffff;
+            padding: 2px 10px;
+            border-radius: 12px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            margin-left: 8px;
+        }
+        .footer {
+            margin-top: 48px;
+            padding-top: 24px;
+            border-top: 1px solid #21262d;
+            color: #8b949e;
+            font-size: 0.85rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Política de Privacidad <span class="badge">Chrome Extension</span></h1>
+        <p class="subtitle">Property Scraper — Extractor de Propiedades</p>
+
+        <h2>Recopilación y uso de datos</h2>
+        <p>Property Scraper es una extensión que funciona completamente en el navegador del usuario.</p>
+
+        <div class="highlight">
+            <p><strong>No recopila datos personales.</strong> La extensión no recopila, almacena ni transmite ningún dato personal, información de navegación o datos identificables del usuario.</p>
+        </div>
+
+        <div class="highlight">
+            <p><strong>No envía datos a servidores externos.</strong> Toda la operación de la extensión se realiza localmente en el navegador del usuario. No existen conexiones a servidores externos, APIs o servicios de análisis.</p>
+        </div>
+
+        <div class="highlight">
+            <p><strong>Almacenamiento local.</strong> Los datos extraídos (información de propiedades inmobiliarias) se almacenan únicamente en el almacenamiento local del navegador (<code>chrome.storage.local</code>) y no son accesibles por ninguna otra extensión o servicio.</p>
+        </div>
+
+        <h2>Permisos solicitados</h2>
+        <ul>
+            <li><strong>activeTab:</strong> Se utiliza exclusivamente para leer el contenido de la página activa del portal inmobiliario cuando el usuario hace clic en "Extraer propiedades". La extensión no modifica ni interactúa con la página de otra forma.</li>
+            <li><strong>storage:</strong> Se utiliza exclusivamente para guardar las propiedades extraídas en el navegador del usuario.</li>
+        </ul>
+
+        <h2>Acceso a sitios web</h2>
+        <p>La extensión se activa únicamente en los siguientes dominios:</p>
+        <ul>
+            <li>idealista.com</li>
+            <li>fotocasa.es</li>
+            <li>fotocasa.com</li>
+            <li>habitaclia.com</li>
+            <li>yaencontre.com</li>
+            <li>pisos.com</li>
+        </ul>
+        <p>No tiene acceso a ningún otro sitio web.</p>
+
+        <h2>Datos recopilados por la extensión</h2>
+        <p>La extensión extrae únicamente información pública de anuncios inmobiliarios publicada por los portales soportados:</p>
+        <ul>
+            <li>Título del anuncio</li>
+            <li>Precio</li>
+            <li>Superficie (m²)</li>
+            <li>Número de habitaciones</li>
+            <li>Planta</li>
+            <li>Dirección/ubicación</li>
+            <li>URL del anuncio</li>
+            <li>Portal de origen</li>
+        </ul>
+        <p>Esta información es de acceso público y se encuentra disponible en las páginas web de los portales.</p>
+
+        <h2>Cambios en esta política</h2>
+        <p>Cualquier cambio en esta política de privacidad será publicado junto con la actualización correspondiente de la extensión en Chrome Web Store.</p>
+
+        <h2>Contacto</h2>
+        <p>Si tienes preguntas sobre esta política de privacidad, puedes contactar a través de la página de soporte de la extensión en Chrome Web Store.</p>
+
+        <div class="footer">
+            <p>Última actualización: 27 de agosto de 2026</p>
+        </div>
+    </div>
+</body>
+</html>
